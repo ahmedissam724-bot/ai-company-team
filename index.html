@@ -1,0 +1,28 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>فريق الشركة بالعربية</title>
+<meta name="description" content="12 وكيلًا بالعربية يجهّزون مشروعك الصغير، وأنت توافق على كل خطوة. مجاني ومفتوح المصدر.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet"><style>
+:root{color-scheme:light;--g:#00a86b;--p:#ffd6e0;--k:#04140d}*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--k);font:17px/1.7 Cairo,Tahoma,sans-serif;overflow-x:clip}
+.band{padding:clamp(32px,5vw,68px) max(5vw,18px)}.in{max-width:1140px;margin:auto}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.2;margin:0 0 12px;font-weight:800;text-wrap:balance}h2{font-size:clamp(25px,3.4vw,36px);line-height:1.3;margin:0 0 22px}h3{margin:0;font-size:19px}p{margin:0;max-width:62ch}
+.hero{background:var(--g);padding-bottom:0}.hero p{font-size:20px;font-weight:600}.hero svg{display:block;width:100%;margin-top:18px}
+a.b,button{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border:0;border-radius:8px;background:var(--k);color:#fff;font:600 17px Cairo,Tahoma,sans-serif;text-decoration:none;cursor:pointer}a.b{margin-top:20px}
+:focus-visible{outline:3px solid var(--p);outline-offset:3px}
+.t{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:0 34px}.t div{padding:14px 0;border-top:2px solid var(--k)}
+.pink{background:var(--p)}ol{margin:0;padding:0;list-style:none;display:grid;gap:24px}pre{margin:8px 0;padding:16px;background:var(--k);color:#fff;border-radius:8px;direction:ltr;text-align:left;overflow-x:auto;font-size:15px}
+ul{margin:0;padding-inline-start:22px}li+li{margin-top:8px}footer{background:var(--k);color:#fff}
+</style></head><body>
+<header class="band hero"><div class="in"><h1>فريق كامل لمشروعك، والكلمة الأخيرة لك</h1><p>12 وكيلًا بالعربية داخل Claude Code: يبحثون ويكتبون وينتجون ويجهّزون البيع. مجاني ومفتوح المصدر.</p><a class="b" href="#install">ثبّت الفريق</a></div>
+<div class="in"><svg id="v" viewBox="0 0 1140 380" role="img" aria-label="أعضاء الفريق يقفون خلف حاجز مكتوب عليه: تنتظر موافقتك"></svg></div></header>
+<main><section class="band"><div class="in"><h2>من في الفريق</h2><div class="t" id="t"></div></div></section>
+<section class="band pink" id="install"><div class="in"><h2>طريقة التثبيت</h2><ol><li><h3>أضف الفريق داخل Claude Code</h3><pre id="c"></pre><button id="cp">انسخ الأمرين</button></li><li><h3>اكتب له طلبك الأول</h3><p>«شغّل فريق الشركة، عندي فكرة مشروع». يسألك مرة عن بلدك وميزانيتك، ثم يبدأ.</p></li><li><h3>وافق أو ارفض</h3><p>يعرض عليك الخلاصة، والتوصية، وأقوى اعتراض، ثم سؤالًا واحدًا.</p></li></ol></div></section>
+<section class="band"><div class="in"><h2>قبل أن تبدأ</h2><ul><li>تحتاج Claude Code وPython 3.</li><li>بوابة الموافقة شبكة أمان وليست حماية كاملة. راجع كل خطوة قبل قبولها.</li><li>النشر والفيديو والصوت تحتاج أدوات تربطها بنفسك، وبعضها مدفوع.</li><li>الأرقام المالية والقانونية تقديرات، ولا يوجد ضمان ربح.</li></ul></div></section></main>
+<footer class="band"><div class="in">مشروع مستقل، غير تابع لشركة Anthropic. الرخصة MIT.</div></footer>
+<script>{const T=[['الباحث','يقيس الطلب والمنافسين والأسعار'],['المؤسس','نموذج العمل والاسم وخطوات التسجيل'],['المالي','يحسب التكلفة ويعترض على القرار الضعيف'],['المنتج','يبني أصغر نسخة قابلة للبيع ويختبرها'],['الفاحص','السرعة والبحث وسهولة استعمال موقعك'],['المسوّق','صفحة البيع وخطة المحتوى'],['البائع','العروض والردود والمتابعة'],['المخطط','يملأ الأيام الفارغة بأفكار ونصوص'],['الفيديو','يحوّل النص إلى فيديو عمودي'],['المنسق','يجهّز مسودة لكل قناة'],['التعليقات','يكتب ردًا جاهزًا لكل تعليق ورسالة'],['المحلل','يقرر ما نكرره وما نوقفه']],$=i=>document.getElementById(i);
+$('t').innerHTML=T.map(x=>`<div><h3>${x[0]}</h3><p>${x[1]}</p></div>`).join('');
+const C=['#ffd6e0','#fff','#ffc94d','#0b5c41'],S=['#8a5a3c','#d9a27a','#b97a52'],H=['#1b120d','#3a2218','#04140d'];
+const f=(x,y,k,i)=>{const c=C[i%4],d=c=='#0b5c41';return `<g transform="translate(${x} ${y}) scale(${k})"><path d="M-62 210V84Q-62 34 0 34T62 84V210Z" fill="${c}"/><path d="M14 35Q62 40 62 84V210H26Z" fill="#04140d" opacity=".12"/><rect x="-13" y="10" width="26" height="36" rx="12" fill="${S[i%3]}"/><circle cy="-14" r="35" fill="${S[i%3]}"/><path d="${i%2?'M-37 -8Q-42 -56 0 -56T37 -8Q22 -34 -10 -32Q-30 -28 -37 -8Z':'M-38 24Q-50 -58 0 -58T38 24Q30 -6 24 -28Q-8 -20 -26 -30Q-26 0 -38 24Z'}" fill="${H[i%3]}"/><text y="102" text-anchor="middle" font-family="Cairo,Tahoma" font-weight="800" font-size="25" fill="${d?'#fff':'#04140d'}">${T[i][0]}</text></g>`};
+let o='';for(let i=0;i<5;i++)o+=f(1140-(210+i*180),72,.92,i);for(let i=5;i<11;i++)o+=f(1140-(120+(i-5)*180),168,1,i);
+$('v').innerHTML=o+'<rect x="0" y="312" width="1140" height="68" fill="#04140d"/>'+[...Array(16)].map((_,i)=>`<path d="M${i*76} 312h38l-26 68h-38z" fill="#ffc94d"/>`).join('')+'<rect x="385" y="300" width="370" height="80" rx="8" fill="#fff"/><text x="570" y="352" text-anchor="middle" font-family="Cairo,Tahoma" font-weight="800" font-size="34" fill="#04140d">تنتظر موافقتك</text>';
+const h=location.hostname,r=h.endsWith('.github.io')?h.split('.')[0]+'/'+(location.pathname.split('/')[1]||'ai-company-team'):'ahmedissam724-bot/ai-company-team',c=`/plugin marketplace add ${r}\n/plugin install ai-company-team@ai-company-team`;$('c').textContent=c;
+$('cp').onclick=async e=>{try{await navigator.clipboard.writeText(c);e.target.textContent='تم النسخ'}catch{getSelection().selectAllChildren($('c'));e.target.textContent='حدّدناهما، انسخهما'}}}</script></body></html>

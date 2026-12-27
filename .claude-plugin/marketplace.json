@@ -1,0 +1,14 @@
+{
+  "name": "ai-company-team",
+  "owner": {
+    "name": "AI Company Team"
+  },
+  "description": "فريق وكلاء بالعربية لإدارة مشروع صغير",
+  "plugins": [
+    {
+      "name": "ai-company-team",
+      "source": "./plugins/ai-company-team",
+      "description": "فريق ذكاء اصطناعي للمشاريع والمحتوى والقنوات والبيع، يعمل يوميًا ولا ينشر أو يصرف إلا بموافقة المالك"
+    }
+  ]
+}
